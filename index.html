@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="top">
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="https://si.puneinternationalcentre.org/wp-content/uploads/2026/03/profile.png"
+  alt="Profile Picture" 
+  width="300"
+  height="300"
+  class="profile-pic">
+            <p class="bio-text">Hello! My name is John Doe. I am learning web development and this is my first portfolio website.</p>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <table class="skills-table">
+                <thead>
+                    <tr>
+                        <th>Skill</th>
+                        <th>Level</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>CSS</td>
+                        <td>Beginner</td>
+                    </tr>
+                    <tr>
+                        <td>JavaScript</td>
+                        <td>Learning</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="projects">
+            <h2>My Projects</h2>
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>A simple HTML &amp; CSS webpage.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>Another awesome mini project.</p>
+            </div>
+        </section>
+
+        <hr class="section-divider">
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <form action="#" method="POST">
+                <table class="contact-table">
+                    <tr>
+                        <td class="label-col"><label for="name">Name:</label></td>
+                        <td class="input-col"><input type="text" id="name" name="name" placeholder="Enter your name" required></td>
+                    </tr>
+                    <tr>
+                        <td class="label-col"><label for="email">Email:</label></td>
+                        <td class="input-col"><input type="email" id="email" name="email" placeholder="Enter your email" required></td>
+                    </tr>
+                    <tr>
+                        <td class="label-col"><label for="message">Message:</label></td>
+                        <td class="input-col"><textarea id="message" name="message" rows="3" placeholder="Write your message" required></textarea></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2" class="submit-col">
+                            <button type="submit" class="btn-send">Send</button>
+                        </td>
+                    </tr>
+                </table>
+            </form>
+        </section>
+    </main>
+
+    <a href="#top" class="back-to-top">&#8593; Back to Top</a>
+
+    <footer></footer>
+
+</body>
+</html>
